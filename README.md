@@ -48,7 +48,7 @@ flowchart TD:-
     A1 -- "Styles Application Layout" --> A0
 
 
-    Installation Steps:-
+ 
 # Install dependencies
 npm install
 
